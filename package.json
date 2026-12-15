@@ -35,7 +35,7 @@
     "@fortawesome/fontawesome-free": "7.3.1",
     "colorthief": "^3.5.0",
     "jqtree": "1.9.1",
-    "jquery": "4.0.0",
+    "jquery": "4.1.0",
     "lodash": "^4.18.1",
     "mousetrap": "1.6.5",
     "opentype.js": "2.0.0",
